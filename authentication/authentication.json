@@ -29051,7 +29051,7 @@
 										"method": "GET",
 										"header": [],
 										"url": {
-											"raw": "https://www.arcgis.com/sharing/rest/search?q=title:\"Seven Natural Wonders of the World\" OR description:\"Seven Natural Wonders of the World\"&f=pjson",
+											"raw": "https://www.arcgis.com/sharing/rest/search?q=title:\"Seven Natural Wonders of the World\" OR description:\"Seven Natural Wonders of the World\"&f=json",
 											"protocol": "https",
 											"host": [
 												"www",
@@ -29071,13 +29071,12 @@
 												},
 												{
 													"key": "f",
-													"value": "pjson"
+													"value": "json"
 												},
 												{
 													"key": "token",
 													"value": "{{ACCESS_TOKEN}}",
 													"description": "If accessing a private item.",
-													"type": "text",
 													"disabled": true
 												}
 											]
