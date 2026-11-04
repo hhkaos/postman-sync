@@ -30118,7 +30118,7 @@
 										"method": "GET",
 										"header": [],
 										"url": {
-											"raw": "https://www.arcgis.com/sharing/rest/search?q=tags:\"USA Demographics\" AND owner:\"esri\"&f=json",
+											"raw": "https://www.arcgis.com/sharing/rest/search?q=owner:\"esri\" and tags:\"usa,demographics\"&f=json",
 											"protocol": "https",
 											"host": [
 												"www",
@@ -30133,7 +30133,7 @@
 											"query": [
 												{
 													"key": "q",
-													"value": "tags:\"USA Demographics\" AND owner:\"esri\""
+													"value": "owner:\"esri\" and tags:\"usa,demographics\""
 												},
 												{
 													"key": "f",
