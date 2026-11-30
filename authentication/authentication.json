@@ -24655,7 +24655,6 @@
 										"com"
 									],
 									"path": [
-										"",
 										"arcgis",
 										"rest",
 										"services",
@@ -24755,7 +24754,7 @@
 										}
 									]
 								},
-								"description": "[Check the documentation](https://developers.arcgis.com/rest/static-maps/arcgis-arcgis-style-along-a-route-get/)"
+								"description": "[To learn more go to the ](https://developers.arcgis.com/documentation/mapping-and-location-services/mapping/static-maps/map-with-a-polygon/#display-a-polygon-for-a-building-footprint) Developer guide."
 							},
 							"response": []
 						},
