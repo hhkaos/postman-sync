@@ -24627,7 +24627,7 @@
 										}
 									]
 								},
-								"description": "Returns a static map image with a polygon overlay using the ArcGIS Static Maps Service.\n\nThe polygon is defined as an array of WGS84 longitude/latitude coordinate pairs that form a closed boundary. The service renders the polygon on top of the chosen ArcGIS basemap style and returns the result as a raster image (PNG by default).\n\n**Authentication**\n\nThis request uses Bearer token authentication. The token is sourced from the `{{ACCESS_TOKEN}}` collection variable. Ensure the variable is set before sending.\n\n**Response**\n\nA successful request returns a binary image (e.g. `image/png`) that can be embedded directly in a web page or application."
+								"description": "Returns a static map image with a polygon overlay using the ArcGIS Static Maps Service.\n\nThe polygon is defined as an array of WGS84 longitude/latitude coordinate pairs that form a closed boundary. The service renders the polygon on top of the chosen ArcGIS basemap style and returns the result as a raster image (PNG by default).\n\n**Authentication**\n\nThis request uses Bearer token authentication. The token is sourced from the `{{ACCESS_TOKEN}}` collection variable. Ensure the variable is set before sending.\n\n**Response**\n\nA successful request returns a binary image (e.g. `image/png`) that can be embedded directly in a web page or application.\n\nTo learn more go to the [Developer guide](https://developers.arcgis.com/documentation/mapping-and-location-services/mapping/static-maps/map-with-a-polygon/)."
 							},
 							"response": []
 						},
