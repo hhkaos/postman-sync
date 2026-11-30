@@ -24626,7 +24626,7 @@
 										}
 									]
 								},
-								"description": "[Check the documentation](https://developers.arcgis.com/rest/static-maps/arcgis-arcgis-style-along-a-route-get/)"
+								"description": "[Check the documentation](https://developers.arcgis.com/rest/static-maps/basemap-style-with-polygon-get/)"
 							},
 							"response": []
 						},
