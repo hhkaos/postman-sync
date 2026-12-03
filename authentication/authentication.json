@@ -23967,8 +23967,7 @@
 											"value": "navigation"
 										}
 									]
-								},
-								"description": "For more information, see [the REST API documentation](https://developers.arcgis.com/rest/static-maps/basemap-style-with-point-get/)."
+								}
 							},
 							"response": []
 						},
