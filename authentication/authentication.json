@@ -24497,11 +24497,13 @@
 									"variable": [
 										{
 											"key": "VERSION",
-											"value": "v1"
+											"value": "v1",
+											"description": "API Version"
 										},
 										{
 											"key": "ARCGIS_STYLE",
-											"value": "human-geography"
+											"value": "human-geography",
+											"description": "ArcGIS Basemap style"
 										}
 									]
 								},
