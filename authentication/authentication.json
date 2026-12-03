@@ -24803,7 +24803,7 @@
 										},
 										{
 											"key": "ARCGIS-STYLE",
-											"value": "",
+											"value": "community",
 											"description": "ArcGIS Basemap style"
 										}
 									]
