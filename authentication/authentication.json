@@ -24396,7 +24396,7 @@
 								"method": "GET",
 								"header": [],
 								"url": {
-									"raw": "https://static-maps-api.arcgis.com/arcgis/rest/services/static-maps-service/v1/static-maps/arcgis/streets/with-polyline?polyline=[[-116.51055445979493,33.82303750349174],[-116.53701714772251,33.82306348953144],[-116.5368920286327,33.82677940662155],[-116.53958208906323,33.826857361194676]]&startSymbolStyle=circle&endSymbolStyle=pin&symbolScale=1&lineColor=007AC2&startSymbolColor=35AB46&endSymbolColor=F36F21&lineWidth=5&width=400&height=500&format=png",
+									"raw": "https://static-maps-api.arcgis.com/arcgis/rest/services/static-maps-service/:VERSION/static-maps/arcgis/:ARCGIS_STYLE/with-polyline?polyline=[[-116.51055445979493,33.82303750349174],[-116.53701714772251,33.82306348953144],[-116.5368920286327,33.82677940662155],[-116.53958208906323,33.826857361194676]]&startSymbolStyle=circle&endSymbolStyle=pin&symbolScale=1&lineColor=007AC2&startSymbolColor=35AB46&endSymbolColor=F36F21&lineWidth=5&width=400&height=500&format=png",
 									"protocol": "https",
 									"host": [
 										"static-maps-api",
@@ -24408,10 +24408,10 @@
 										"rest",
 										"services",
 										"static-maps-service",
-										"v1",
+										":VERSION",
 										"static-maps",
 										"arcgis",
-										"streets",
+										":ARCGIS_STYLE",
 										"with-polyline"
 									],
 									"query": [
@@ -24482,6 +24482,16 @@
 											"value": "string",
 											"description": "The authentication token, used to access the static maps service.",
 											"disabled": true
+										}
+									],
+									"variable": [
+										{
+											"key": "VERSION",
+											"value": "v1"
+										},
+										{
+											"key": "ARCGIS_STYLE",
+											"value": "human-geography"
 										}
 									]
 								},
@@ -24624,7 +24634,7 @@
 										},
 										{
 											"key": "ARCGIS-STYLE",
-											"value": "imagery",
+											"value": "human-geography-dark",
 											"description": "ArcGIS Basemap style"
 										}
 									]
