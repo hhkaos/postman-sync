@@ -23709,7 +23709,7 @@
 										}
 									]
 								},
-								"description": "# /with-point\n\nReturns a static map image with a single point symbol rendered at the specified coordinates. Use the `x` and `y` parameters to set the point location in WGS84 decimal degrees, and the `:ARCGIS-STYLE` path variable to choose the basemap style (e.g. `navigation`, `streets`, `imagery`).\n\nThe point appearance is controlled by `symbolStyle` (e.g. `pin`, `square`), `symbolColor` (hex color without `#`), `symbolScale`, and `symbolLabel`. Map extent is determined by the `zoom`, `width`, and `height` parameters, or optionally by `centerX`/`centerY` with `padding`.\n\nTo learn more go to the [Developer guide](https://developers.arcgis.com/documentation/mapping-and-location-services/mapping/static-maps/map-with-a-point/#display-a-point-with-a-default-symbol)."
+								"description": "## /with-point\n\nReturns a static map image with a single point symbol rendered at the specified coordinates. Use the `x` and `y` parameters to set the point location in WGS84 decimal degrees, and the `:ARCGIS-STYLE` path variable to choose the basemap style (e.g. `navigation`, `streets`, `imagery`).\n\nThe point appearance is controlled by `symbolStyle` (e.g. `pin`, `square`), `symbolColor` (hex color without `#`), `symbolScale`, and `symbolLabel`. Map extent is determined by the `zoom`, `width`, and `height` parameters, or optionally by `centerX`/`centerY` with `padding`.\n\nTo learn more go to the [Developer guide](https://developers.arcgis.com/documentation/mapping-and-location-services/mapping/static-maps/map-with-a-point/#display-a-point-with-a-default-symbol)."
 							},
 							"response": []
 						},
