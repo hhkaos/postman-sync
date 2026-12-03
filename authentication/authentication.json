@@ -24756,7 +24756,7 @@
 										}
 									]
 								},
-								"description": "To learn more go to the [Developer guide.](https://developers.arcgis.com/documentation/mapping-and-location-services/mapping/static-maps/map-with-a-polygon/#display-a-polygon-for-a-building-footprint)"
+								"description": "## /with-polygon\n\nReturns a static map image (PNG, 500×250 px) that renders a building-footprint polygon on an ArcGIS Navigation basemap.\n\nThe polygon is defined by an ordered array of \\[longitude, latitude\\] coordinate pairs passed in the `polygon` parameter. The example coordinates trace a building footprint in the Denver, CO area. The map is centered with `centerX` / `centerY` at zoom level 15.\n\n**Authentication**  \nRequires a valid ArcGIS access token supplied as a Bearer token. An optional `token` query parameter (disabled by default) can be used instead.\n\n**Styling parameters**\n\n- `fillStyle` / `fillColor` — polygon fill style and color.\n    \n- `outlineStyle` / `outlineWidth` / `outlineColor` — polygon outline style, width, and color.\n    \n\n**Optional parameters (disabled)**\n\n- `radius` — minimum geographic area (in meters) around the center point, or around the geometry if no center is supplied.\n    \n- `padding` — padding percentages around the map extent.\n    \n\nTo learn more go to the [Developer guide](https://developers.arcgis.com/documentation/mapping-and-location-services/mapping/static-maps/map-with-a-polygon/#display-a-polygon-for-a-building-footprint)."
 							},
 							"response": []
 						},
