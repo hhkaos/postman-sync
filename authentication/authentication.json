@@ -23481,7 +23481,8 @@
 											"description": "ArcGIS Basemap style"
 										}
 									]
-								}
+								},
+								"description": "Returns the attribution text for an ArcGIS basemap style used by the static maps service. Use it to get the copyright and data-provider credits you must display with any static map image you generate.\n\n## Endpoint\n`GET /arcgis/rest/services/static-maps-service/{VERSION}/static-maps/arcgis/{ARCGIS-STYLE}/attribution`\n\n## Path variables\n- `VERSION`: API version. One of `beta`, `beta-rc` or `v1`. Default: `v1`.\n- `ARCGIS-STYLE`: ArcGIS basemap style. One of `navigation`, `navigation-night`, `streets`, `streets-night` or `imagery`.\n\n## Authentication\nBearer token. The request sends the `ACCESS_TOKEN` variable as the token.\n\n## Request body\nNone.\n\n## Response\nA successful call returns `200 OK` with the attribution information for the chosen basemap style. Show this text alongside the static map.\n\n## Notes\n- Attribution differs by basemap style, so call this endpoint with the same style you use to request the map.\n- A `401` or `403` response usually means the token is missing, expired or lacks access to the basemap."
 							},
 							"response": [
 								{
