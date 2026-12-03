@@ -23964,7 +23964,7 @@
 										},
 										{
 											"key": "ARCGIS-STYLE",
-											"value": "navigation"
+											"value": "community"
 										}
 									]
 								},
@@ -24095,7 +24095,7 @@
 										},
 										{
 											"key": "ARCGIS-STYLE",
-											"value": "streets",
+											"value": "newspaper",
 											"description": "ArcGIS Basemap style"
 										}
 									]
