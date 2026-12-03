@@ -23723,7 +23723,7 @@
 								"method": "GET",
 								"header": [],
 								"url": {
-									"raw": "https://static-maps-api.arcgis.com/arcgis/rest/services/static-maps-service/v1/static-maps/arcgis/imagery/with-point?format=jpeg&height=400&width=600&symbolStyle=none&zoom=14&x=-121.67579933611826&y=39.17655859425453",
+									"raw": "https://static-maps-api.arcgis.com/arcgis/rest/services/static-maps-service/:VERSION/static-maps/arcgis/:ARCGIS-STYLE/with-point?format=jpeg&height=400&width=600&symbolStyle=none&zoom=14&x=-121.67579933611826&y=39.17655859425453",
 									"protocol": "https",
 									"host": [
 										"static-maps-api",
@@ -23735,10 +23735,10 @@
 										"rest",
 										"services",
 										"static-maps-service",
-										"v1",
+										":VERSION",
 										"static-maps",
 										"arcgis",
-										"imagery",
+										":ARCGIS-STYLE",
 										"with-point"
 									],
 									"query": [
@@ -23824,6 +23824,16 @@
 										{
 											"key": "y",
 											"value": "39.17655859425453"
+										}
+									],
+									"variable": [
+										{
+											"key": "VERSION",
+											"value": "v1"
+										},
+										{
+											"key": "ARCGIS-STYLE",
+											"value": "midcentury"
 										}
 									]
 								},
