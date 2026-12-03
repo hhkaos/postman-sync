@@ -24208,7 +24208,8 @@
 											"description": "ArcGIS Basemap style"
 										}
 									]
-								}
+								},
+								"description": "## /with-many-points\n\nReturns a static map image (not JSON) that displays multiple points using the ArcGIS Static Basemap Tiles / Static Maps service `with-many-points` operation. This example uses the default pin symbols, numbered labels, and the ArcGIS blue color.\n\n**Authentication**  \nBearer token, supplied through the `ACCESS_TOKEN` variable.\n\n**Path variables**\n\n- `VERSION`: API version (for example, `v1`).\n    \n- `ARCGIS_STYLE`: ArcGIS basemap style (for example, `imagery`).\n    \n\n**Query parameters**\n\n- `points`: Required. Array of \\[longitude, latitude\\] pairs in WGS84 decimal degrees, for example `[[-98.426,29.364],[-98.4296,29.3632]]`.\n    \n- `symbolStyle`: Marker shape: `pin` or `circle`.\n    \n- `labelOption`: Label for each point: `number` or `letter`.\n    \n- `symbolScale`: Scale factor for the symbol size (`1` is the default).\n    \n- `symbolColor`: Hex color of the symbol without the `#`, for example `007AC2`.\n    \n- `width`, `height`: Output image size in pixels.\n    \n- `padding`: Space around the points in pixels, for example `[10]` (all sides) or `[20,20,20,20]`.\n    \n- `centerX`, `centerY` (disabled): Map center in WGS84 decimal degrees.\n    \n- `radius` (disabled): Minimum area, in meters, around the center point.\n    \n- `zoom` (disabled): Level of detail of the map.\n    \n\n**Response**  \n`200 OK` with the rendered map image showing the points. Invalid parameters or a missing or invalid token return an error."
 							},
 							"response": []
 						},
