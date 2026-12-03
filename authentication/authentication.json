@@ -24098,7 +24098,8 @@
 											"description": "ArcGIS Basemap style"
 										}
 									]
-								}
+								},
+								"description": "## Map with multiple points\n\nReturns a static map image of a basemap with up to 10 point symbols drawn on it, using the ArcGIS Static Basemap Tiles / Static Maps service `with-many-points` endpoint.\n\n### Endpoint\n`GET /arcgis/rest/services/static-maps-service/:VERSION/static-maps/arcgis/:ARCGIS-STYLE/with-many-points`\n\n### Authentication\nBearer token, supplied through the `ACCESS_TOKEN` variable.\n\n### Path variables\n- `VERSION`: API version (for example `v1`).\n- `ARCGIS-STYLE`: Basemap style. One of `navigation`, `navigation-night`, `streets`, `streets-night`, `imagery`.\n\n### Query parameters\n- `points` (required): Array of `[x, y]` coordinate pairs in WGS84, up to 10 points. Example: `[[-117.1601,32.7055],[-117.1570,32.7076]]`.\n- `labelOption`: Label on each point symbol: `none`, `letter`, or `number`.\n- `symbolStyle`: `pin` or `circle`.\n- `symbolColor`: Six-character hexadecimal color, for example `007AC2`.\n- `symbolScale`: Symbol size scale factor, 0.1 to 4 (default 1).\n- `format`: Output image format, for example `jpeg`.\n- `width`, `height`: Image size in pixels.\n- `padding`: Padding percentages around the map extent, for example `[20,20,20,20]`.\n- `attribution`: Attribution footer style, for example `none`.\n- `referenceDetails`: Controls labels and feature symbology visibility. Currently supported only for the `arcgis/imagery` style.\n- `centerX`, `centerY`, `radius`, `zoom` (disabled by default): Optionally set the map center in WGS84 degrees, the minimum area in meters around the center, and the level of detail.\n\n### Response\nA map image in the requested format, showing the points on the chosen basemap."
 							},
 							"response": []
 						},
