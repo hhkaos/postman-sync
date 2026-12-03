@@ -24371,7 +24371,7 @@
 										},
 										{
 											"key": "ARCGIS-STYLE",
-											"value": "streets",
+											"value": "light-gray",
 											"description": "ArcGIS Basemap style"
 										}
 									]
