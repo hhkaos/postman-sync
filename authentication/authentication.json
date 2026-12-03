@@ -24208,8 +24208,7 @@
 											"description": "ArcGIS Basemap style"
 										}
 									]
-								},
-								"description": "[Check the documentation](https://developers.arcgis.com/rest/static-maps/arcgis-arcgis-style-using-many-points-get/)"
+								}
 							},
 							"response": []
 						},
