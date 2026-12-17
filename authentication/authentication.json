@@ -23590,7 +23590,7 @@
 								"method": "GET",
 								"header": [],
 								"url": {
-									"raw": "https://static-maps-api.arcgis.com/arcgis/rest/services/static-maps-service/:VERSION/static-maps/arcgis/:ARCGIS-STYLE/with-point?x=-117.1956&y=34.0567&symbolStyle=pin&symbolColor=007AC2&zoom=11&width=350&height=500",
+									"raw": "https://static-maps-api.arcgis.com/arcgis/rest/services/static-maps-service/:VERSION/static-maps/:BASEMAP-TYPE/:BASEMAP-STYLE/with-point?x=-117.1956&y=34.0567&symbolStyle=pin&symbolColor=007AC2&zoom=11&width=350&height=500",
 									"protocol": "https",
 									"host": [
 										"static-maps-api",
@@ -23604,98 +23604,115 @@
 										"static-maps-service",
 										":VERSION",
 										"static-maps",
-										"arcgis",
-										":ARCGIS-STYLE",
+										":BASEMAP-TYPE",
+										":BASEMAP-STYLE",
 										"with-point"
 									],
 									"query": [
 										{
 											"key": "format",
 											"value": "jpeg",
+											"$type": "{\"type\":\"\",\"format\":\"\",\"required\":false,\"deprecated\":false,\"default\":\"\",\"enum\":[],\"pattern\":\"\",\"minLength\":\"\",\"maxLength\":\"\",\"minItems\":\"\",\"maxItems\":\"\",\"minimum\":\"\",\"maximum\":\"\",\"uniqueItems\":false}",
 											"description": "Output image format of the map.",
 											"disabled": true
 										},
 										{
 											"key": "padding",
 											"value": "[20]",
+											"$type": "{\"type\":\"\",\"format\":\"\",\"required\":false,\"deprecated\":false,\"default\":\"\",\"enum\":[],\"pattern\":\"\",\"minLength\":\"\",\"maxLength\":\"\",\"minItems\":\"\",\"maxItems\":\"\",\"minimum\":\"\",\"maximum\":\"\",\"uniqueItems\":false}",
 											"description": "Padding percentages around the map extent.",
 											"disabled": true
 										},
 										{
 											"key": "symbolScale",
 											"value": "2",
+											"$type": "{\"type\":\"\",\"format\":\"\",\"required\":false,\"deprecated\":false,\"default\":\"\",\"enum\":[],\"pattern\":\"\",\"minLength\":\"\",\"maxLength\":\"\",\"minItems\":\"\",\"maxItems\":\"\",\"minimum\":\"\",\"maximum\":\"\",\"uniqueItems\":false}",
 											"description": "Scale factor applied to the point symbol size.",
 											"disabled": true
 										},
 										{
 											"key": "symbolLabel",
 											"value": "A",
+											"$type": "{\"type\":\"\",\"format\":\"\",\"required\":false,\"deprecated\":false,\"default\":\"\",\"enum\":[],\"pattern\":\"\",\"minLength\":\"\",\"maxLength\":\"\",\"minItems\":\"\",\"maxItems\":\"\",\"minimum\":\"\",\"maximum\":\"\",\"uniqueItems\":false}",
 											"description": "Label displayed on the point symbol.",
 											"disabled": true
 										},
 										{
 											"key": "centerX",
 											"value": "-0.12",
+											"$type": "{\"type\":\"\",\"format\":\"\",\"required\":false,\"deprecated\":false,\"default\":\"\",\"enum\":[],\"pattern\":\"\",\"minLength\":\"\",\"maxLength\":\"\",\"minItems\":\"\",\"maxItems\":\"\",\"minimum\":\"\",\"maximum\":\"\",\"uniqueItems\":false}",
 											"description": "X-coordinate of the map center in WGS84 decimal degrees.",
 											"disabled": true
 										},
 										{
 											"key": "centerY",
 											"value": "51.5",
+											"$type": "{\"type\":\"\",\"format\":\"\",\"required\":false,\"deprecated\":false,\"default\":\"\",\"enum\":[],\"pattern\":\"\",\"minLength\":\"\",\"maxLength\":\"\",\"minItems\":\"\",\"maxItems\":\"\",\"minimum\":\"\",\"maximum\":\"\",\"uniqueItems\":false}",
 											"description": "Y-coordinate of the map center in WGS84 decimal degrees.",
 											"disabled": true
 										},
 										{
 											"key": "zoom",
 											"value": "12",
+											"$type": "{\"type\":\"\",\"format\":\"\",\"required\":false,\"deprecated\":false,\"default\":\"\",\"enum\":[],\"pattern\":\"\",\"minLength\":\"\",\"maxLength\":\"\",\"minItems\":\"\",\"maxItems\":\"\",\"minimum\":\"\",\"maximum\":\"\",\"uniqueItems\":false}",
 											"description": "A number that defines the level of detail of the map.",
 											"disabled": true
 										},
 										{
 											"key": "attribution",
 											"value": "auto",
+											"$type": "{\"type\":\"\",\"format\":\"\",\"required\":false,\"deprecated\":false,\"default\":\"\",\"enum\":[],\"pattern\":\"\",\"minLength\":\"\",\"maxLength\":\"\",\"minItems\":\"\",\"maxItems\":\"\",\"minimum\":\"\",\"maximum\":\"\",\"uniqueItems\":false}",
 											"description": "Attribution footer style.",
 											"disabled": true
 										},
 										{
 											"key": "referenceDetails",
 											"value": "all",
+											"$type": "{\"type\":\"\",\"format\":\"\",\"required\":false,\"deprecated\":false,\"default\":\"\",\"enum\":[],\"pattern\":\"\",\"minLength\":\"\",\"maxLength\":\"\",\"minItems\":\"\",\"maxItems\":\"\",\"minimum\":\"\",\"maximum\":\"\",\"uniqueItems\":false}",
 											"description": "A basemap option that controls the visibility of labels and feature symbology. This parameter is currently supported only for the arcgis/imagery style.",
 											"disabled": true
 										},
 										{
 											"key": "token",
 											"value": "",
+											"$type": "{\"type\":\"\",\"format\":\"\",\"required\":false,\"deprecated\":false,\"default\":\"\",\"enum\":[],\"pattern\":\"\",\"minLength\":\"\",\"maxLength\":\"\",\"minItems\":\"\",\"maxItems\":\"\",\"minimum\":\"\",\"maximum\":\"\",\"uniqueItems\":false}",
 											"description": "An access token with the static maps service privilege.",
 											"disabled": true
 										},
 										{
 											"key": "x",
-											"value": "-117.1956"
+											"value": "-117.1956",
+											"$type": "{\"type\":\"\",\"format\":\"\",\"required\":false,\"deprecated\":false,\"default\":\"\",\"enum\":[],\"pattern\":\"\",\"minLength\":\"\",\"maxLength\":\"\",\"minItems\":\"\",\"maxItems\":\"\",\"minimum\":\"\",\"maximum\":\"\",\"uniqueItems\":false}"
 										},
 										{
 											"key": "y",
-											"value": "34.0567"
+											"value": "34.0567",
+											"$type": "{\"type\":\"\",\"format\":\"\",\"required\":false,\"deprecated\":false,\"default\":\"\",\"enum\":[],\"pattern\":\"\",\"minLength\":\"\",\"maxLength\":\"\",\"minItems\":\"\",\"maxItems\":\"\",\"minimum\":\"\",\"maximum\":\"\",\"uniqueItems\":false}"
 										},
 										{
 											"key": "symbolStyle",
-											"value": "pin"
+											"value": "pin",
+											"$type": "{\"type\":\"\",\"format\":\"\",\"required\":false,\"deprecated\":false,\"default\":\"\",\"enum\":[],\"pattern\":\"\",\"minLength\":\"\",\"maxLength\":\"\",\"minItems\":\"\",\"maxItems\":\"\",\"minimum\":\"\",\"maximum\":\"\",\"uniqueItems\":false}"
 										},
 										{
 											"key": "symbolColor",
-											"value": "007AC2"
+											"value": "007AC2",
+											"$type": "{\"type\":\"\",\"format\":\"\",\"required\":false,\"deprecated\":false,\"default\":\"\",\"enum\":[],\"pattern\":\"\",\"minLength\":\"\",\"maxLength\":\"\",\"minItems\":\"\",\"maxItems\":\"\",\"minimum\":\"\",\"maximum\":\"\",\"uniqueItems\":false}"
 										},
 										{
 											"key": "zoom",
-											"value": "11"
+											"value": "11",
+											"$type": "{\"type\":\"\",\"format\":\"\",\"required\":false,\"deprecated\":false,\"default\":\"\",\"enum\":[],\"pattern\":\"\",\"minLength\":\"\",\"maxLength\":\"\",\"minItems\":\"\",\"maxItems\":\"\",\"minimum\":\"\",\"maximum\":\"\",\"uniqueItems\":false}"
 										},
 										{
 											"key": "width",
-											"value": "350"
+											"value": "350",
+											"$type": "{\"type\":\"\",\"format\":\"\",\"required\":false,\"deprecated\":false,\"default\":\"\",\"enum\":[],\"pattern\":\"\",\"minLength\":\"\",\"maxLength\":\"\",\"minItems\":\"\",\"maxItems\":\"\",\"minimum\":\"\",\"maximum\":\"\",\"uniqueItems\":false}"
 										},
 										{
 											"key": "height",
-											"value": "500"
+											"value": "500",
+											"$type": "{\"type\":\"\",\"format\":\"\",\"required\":false,\"deprecated\":false,\"default\":\"\",\"enum\":[],\"pattern\":\"\",\"minLength\":\"\",\"maxLength\":\"\",\"minItems\":\"\",\"maxItems\":\"\",\"minimum\":\"\",\"maximum\":\"\",\"uniqueItems\":false}"
 										}
 									],
 									"variable": [
@@ -23704,8 +23721,12 @@
 											"value": "v1"
 										},
 										{
-											"key": "ARCGIS-STYLE",
-											"value": "navigation"
+											"key": "BASEMAP-TYPE",
+											"value": "open"
+										},
+										{
+											"key": "BASEMAP-STYLE",
+											"value": "osm-style"
 										}
 									]
 								},
