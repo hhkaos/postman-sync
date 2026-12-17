@@ -24963,7 +24963,7 @@
 									}
 								},
 								"url": {
-									"raw": "https://static-maps-api.arcgis.com/arcgis/rest/services/static-maps-service/:VERSION/static-maps/arcgis/:ARCGIS-STYLE/with-overlay",
+									"raw": "https://static-maps-api.arcgis.com/arcgis/rest/services/static-maps-service/:VERSION/static-maps/:BASEMAP-TYPE/:BASEMAP-STYLE/with-overlay",
 									"protocol": "https",
 									"host": [
 										"static-maps-api",
@@ -24977,20 +24977,22 @@
 										"static-maps-service",
 										":VERSION",
 										"static-maps",
-										"arcgis",
-										":ARCGIS-STYLE",
+										":BASEMAP-TYPE",
+										":BASEMAP-STYLE",
 										"with-overlay"
 									],
 									"variable": [
 										{
 											"key": "VERSION",
-											"value": "v1",
-											"description": "API Version"
+											"value": "v1"
 										},
 										{
-											"key": "ARCGIS-STYLE",
-											"value": "streets",
-											"description": "ArcGIS Basemap style"
+											"key": "BASEMAP-TYPE",
+											"value": "open"
+										},
+										{
+											"key": "BASEMAP-STYLE",
+											"value": "navigation"
 										}
 									]
 								},
